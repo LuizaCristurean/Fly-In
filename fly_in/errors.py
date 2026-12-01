@@ -26,3 +26,7 @@ class ParseError(FlyInError):
         super().__init__(text)
         self.message = message
         self.line_number = line_number
+
+
+class UnsolvableError(FlyInError):
+    """The map is valid but the drones cannot reach the end zone."""
