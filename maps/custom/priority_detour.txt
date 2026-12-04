@@ -1,0 +1,10 @@
+# Same length two ways: the priority road is preferred.
+nb_drones: 2
+start_hub: start 0 0 [color=green]
+hub: plain 1 1 [color=blue]
+hub: fast 1 -1 [zone=priority color=gold max_drones=2]
+end_hub: goal 2 0 [color=red]
+connection: start-plain
+connection: plain-goal
+connection: start-fast
+connection: fast-goal

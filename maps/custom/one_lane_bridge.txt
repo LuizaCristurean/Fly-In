@@ -1,0 +1,7 @@
+# Every drone must cross one zone that holds a single drone.
+nb_drones: 4
+start_hub: start 0 0 [color=green]
+hub: bridge 1 0 [color=yellow]
+end_hub: goal 2 0 [color=red]
+connection: start-bridge
+connection: bridge-goal
