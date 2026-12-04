@@ -1,13 +1,19 @@
 # Map used by "make run" and "make debug" (override with MAP=...).
 MAP ?= maps/easy/01_linear_path.txt
 
-.PHONY: install run debug clean lint lint-strict test
+.PHONY: install run plain debug clean lint lint-strict test
 
 install:
 	uv sync
 
 run:
+	uv run python main.py --visual $(MAP)
+
+plain:
 	uv run python main.py $(MAP)
+
+terminal:
+	uv run python main.py --terminal $(MAP)
 
 debug:
 	uv run python -m pdb main.py $(MAP)

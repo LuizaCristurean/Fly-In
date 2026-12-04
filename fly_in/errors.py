@@ -30,3 +30,11 @@ class ParseError(FlyInError):
 
 class UnsolvableError(FlyInError):
     """The map is valid but the drones cannot reach the end zone."""
+
+
+class InvalidScheduleError(FlyInError):
+    """A schedule breaks one of the movement or capacity rules."""
+
+
+class DisplayError(FlyInError):
+    """The graphical window could not be opened."""
